@@ -1,0 +1,5 @@
+{
+  "name": "Cloud Security Scanner",
+  "description": "A comprehensive cloud misconfiguration scanner for AWS, Azure, and GCP. It discovers resources, detects security misconfigurations, maps them to industry benchmarks (CIS, NIST, OWASP), and presents the findings in a clear, actionable dashboard.",
+  "requestFramePermissions": []
+}
